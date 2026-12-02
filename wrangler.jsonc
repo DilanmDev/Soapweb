@@ -1,0 +1,10 @@
+{
+	"name": "soapweb",
+	"main": "./dist/_worker.js/index.js",
+	"compatibility_date": "2026-12-02",
+	"compatibility_flags": ["nodejs_compat"],
+	"assets": {
+		"binding": "ASSETS",
+		"directory": "./dist"
+	}
+}
