@@ -1,0 +1,15 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+
+export interface Props extends HTMLAttributes<'nav'> {}
+
+const { class: className, ...props } = Astro.props;
+---
+
+<nav
+	aria-label="Navegación principal"
+	class:list={['min-h-20 !flex items-center py-2 bg-white', className]}
+	{...props}
+>
+	<a class="font-semibold transition hover:text-theme-base-600" href="/">Inicio</a>
+</nav>

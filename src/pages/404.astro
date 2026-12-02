@@ -1,0 +1,12 @@
+---
+import PrimaryLayout from '~/layouts/PrimaryLayout.astro';
+
+export const prerender = true;
+---
+
+<PrimaryLayout title="No encontrado">
+	<main class="py-16">
+		<h1 class="mb-6 text-3xl font-semibold">Página no encontrada</h1>
+		<a class="font-semibold underline" href="/">Volver al inicio</a>
+	</main>
+</PrimaryLayout>

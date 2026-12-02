@@ -1,0 +1,9 @@
+---
+export interface Props {
+	class?: string;
+}
+---
+
+<footer class={Astro.props.class}>
+	<p class="py-6 text-sm text-theme-base-600">© {new Date().getFullYear()} Todos los derechos reservados.</p>
+</footer>
